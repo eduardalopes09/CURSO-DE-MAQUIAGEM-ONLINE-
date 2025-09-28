@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Curso de Maquiagem — Beleza em Foco</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="description" content="Curso prático e completo de maquiagem: do básico ao profissional. Aulas presenciais e online, certificado e turmas reduzidas." />
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+  <header class="bg-gradient-to-r from-pink-300 to-purple-300 shadow">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <h1 class="text-2xl font-extrabold tracking-tight">Beleza em Foco</h1>
+      <nav class="hidden md:flex gap-6">
+        <a href="#sobre" class="hover:underline">Sobre</a>
+        <a href="#modulos" class="hover:underline">Módulos</a>
+        <a href="#certificado" class="hover:underline">Certificado</a>
+        <a href="#precos" class="hover:underline">Preços</a>
+        <a href="#contato" class="bg-white/80 px-4 py-2 rounded shadow hover:bg-white">Inscreva-se</a>
+      </nav>
+      <button class="md:hidden p-2" id="menuBtn">☰</button>
+    </div>
+  </header>
+
+  <!-- Mobile menu -->
+  <div id="mobileMenu" class="hidden bg-white shadow-md md:hidden">
+    <div class="px-6 py-4 flex flex-col gap-3">
+      <a href="#sobre">Sobre</a>
+      <a href="#modulos">Módulos</a>
+      <a href="#certificado">Certificado</a>
+      <a href="#precos">Preços</a>
+      <a href="#contato" class="font-semibold">Inscreva-se</a>
+    </div>
+  </div>
+
+  <main class="max-w-6xl mx-auto px-6 py-12">
+    <!-- Hero -->
+    <section class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-4xl font-extrabold mb-4">Curso de Maquiagem Profissional</h2>
+        <p class="mb-6 text-lg">Aprenda técnicas passo a passo — do look natural ao glam total. Aulas práticas, material incluso e certificado ao final.</p>
+        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-6">
+          <li class="bg-white/70 p-3 rounded shadow">Turmas reduzidas</li>
+          <li class="bg-white/70 p-3 rounded shadow">Aulas ao vivo e gravações</li>
+          <li class="bg-white/70 p-3 rounded shadow">Material profissional</li>
+          <li class="bg-white/70 p-3 rounded shadow">Suporte pós-curso</li>
+        </ul>
+        <a href="#contato" class="inline-block bg-pink-500 text-white px-6 py-3 rounded-lg shadow hover:opacity-90">Quero me inscrever</a>
+      </div>
+      <div class="rounded-lg overflow-hidden shadow-lg">
+        <img src="https://images.unsplash.com/photo-1556228453-4dbee8d15e6b?auto=format&fit=crop&w=1200&q=60" alt="Maquiagem" class="w-full h-64 object-cover">
+      </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="mt-12 bg-white p-6 rounded-lg shadow">
+      <h3 class="text-2xl font-bold mb-3">Sobre o curso</h3>
+      <p class="mb-3">O curso "Beleza em Foco" foi criado para quem deseja iniciar na maquiagem ou transformar a paixão em profissão. São 60 horas de conteúdo prático e teórico, com foco em técnicas atuais, higiene, colorimetria e atendimento ao cliente.</p>
+      <p>As aulas são ministradas por profissionais do mercado, com material incluso e atendimento individualizado para corrigir e aperfeiçoar seus pontos fortes.</p>
+    </section>
+
+    <!-- Módulos -->
+    <section id="modulos" class="mt-8 grid md:grid-cols-3 gap-6">
+      <article class="bg-white p-5 rounded-lg shadow">
+        <h4 class="font-semibold">Módulo 1 — Básico</h4>
+        <p class="text-sm mt-2">Introdução aos produtos, preparação de pele, correções básicas e penteados rápidos.</p>
+      </article>
+      <article class="bg-white p-5 rounded-lg shadow">
+        <h4 class="font-semibold">Módulo 2 — Olhos e técnicas</h4>
+        <p class="text-sm mt-2">Sombras, delineados, cílios postiços, e técnicas para diferentes formatos de olhos.</p>
+      </article>
+      <article class="bg-white p-5 rounded-lg shadow">
+        <h4 class="font-semibold">Módulo 3 — Noivas e eventos</h4>
+        <p class="text-sm mt-2">Maquiagem para longa duração, fotografia e consultoria para noivas e eventos.</p>
+      </article>
+      <article class="bg-white p-5 rounded-lg shadow">
+        <h4 class="font-semibold">Módulo 4 — Contorno e luz</h4>
+        <p class="text-sm mt-2">Técnicas de contorno, iluminação do rosto, e correção avançada.</p>
+      </article>
+      <article class="bg-white p-5 rounded-lg shadow">
+        <h4 class="font-semibold">Módulo 5 — Social media</h4>
+        <p class="text-sm mt-2">Foto e vídeo: como adaptar a maquiagem para redes sociais e reels.</p>
+      </article>
+      <article class="bg-white p-5 rounded-lg shadow">
+        <h4 class="font-semibold">Módulo 6 — Atendimento & negócio</h4>
+        <p class="text-sm mt-2">Precificação, portfólio, atendimento ao cliente e redes sociais para maquiadoras.</p>
+      </article>
+    </section>
+
+    <!-- Instrutora e Certificado -->
+    <section id="certificado" class="mt-10 bg-gradient-to-r from-purple-50 to-pink-50 p-6 rounded-lg shadow flex flex-col md:flex-row gap-6 items-center">
+      <div class="w-32 h-32 rounded-full overflow-hidden shadow">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=800&q=60" alt="Instrutora" class="w-full h-full object-cover">
+      </div>
+      <div>
+        <h4 class="text-xl font-bold">Com quem você vai aprender</h4>
+        <p class="mt-2">Camila Santos — maquiadora profissional com 10 anos de experiência em editoriais, casamentos e produção para TV. Formada em beleza profissional e instrutora certificada.</p>
+        <p class="mt-3 font-semibold">Ao final do curso: certificado de conclusão e apoio para montagem de portfólio.</p>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section class="mt-10">
+      <h3 class="text-2xl font-bold mb-4">Depoimentos</h3>
+      <div class="grid md:grid-cols-3 gap-4">
+        <blockquote class="bg-white p-4 rounded shadow">"Aprendi técnicas que uso no meu trabalho diário. Professora super atenciosa." — Ana, 24</blockquote>
+        <blockquote class="bg-white p-4 rounded shadow">"As aulas online são práticas e fáceis de acompanhar." — Júlia, 30</blockquote>
+        <blockquote class="bg-white p-4 rounded shadow">"Melhorei meu portfólio e comecei a atender eventos." — Marina, 27</blockquote>
+      </div>
+    </section>
+
+    <!-- Preços -->
+    <section id="precos" class="mt-10 grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h4 class="font-bold text-lg">Intensivo (4 semanas)</h4>
+        <p class="mt-3">60 horas | Aulas presenciais + material</p>
+        <p class="mt-4 font-semibold">R$ 1.200 à vista ou 3x R$ 420</p>
+        <button class="mt-4 bg-pink-500 text-white px-4 py-2 rounded">Inscrever</button>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h4 class="font-bold text-lg">Online (autoestudo)</h4>
+        <p class="mt-3">Aulas gravadas, atividades e certificado</p>
+        <p class="mt-4 font-semibold">R$ 350 único</p>
+        <button class="mt-4 bg-pink-500 text-white px-4 py-2 rounded">Comprar</button>
+      </div>
+      <div class="bg-white p-6 rounded-lg shadow">
+        <h4 class="font-bold text-lg">Masterclass (1 dia)</h4>
+        <p class="mt-3">Aula intensiva de técnicas avançadas</p>
+        <p class="mt-4 font-semibold">R$ 180</p>
+        <button class="mt-4 bg-pink-500 text-white px-4 py-2 rounded">Reservar</button>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="mt-10 bg-white p-6 rounded-lg shadow">
+      <h3 class="text-2xl font-bold mb-4">Perguntas frequentes</h3>
+      <details class="mb-2"><summary class="font-semibold">Preciso ter experiência?</summary><p class="mt-2">Não — começamos do básico e avançamos conforme a turma.</p></details>
+      <details class="mb-2"><summary class="font-semibold">Recebo certificado?</summary><p class="mt-2">Sim, certificado de conclusão em todas as versões do curso.</p></details>
+      <details><summary class="font-semibold">Há parcelamento?</summary><p class="mt-2">Sim, oferecemos parcelamento em até 3 vezes no cartão para modalidades selecionadas.</p></details>
+    </section>
+
+    <!-- Contato / Inscrição -->
+    <section id="contato" class="mt-10 bg-gradient-to-r from-pink-50 to-purple-50 p-6 rounded-lg shadow">
+      <h3 class="text-2xl font-bold mb-4">Inscreva-se / Fale conosco</h3>
+      <form id="signupForm" class="grid md:grid-cols-2 gap-4">
+        <input required name="nome" placeholder="Seu nome" class="p-3 rounded border" />
+        <input required name="email" type="email" placeholder="Seu e-mail" class="p-3 rounded border" />
+        <input name="telefone" placeholder="Telefone (opcional)" class="p-3 rounded border" />
+        <select name="curso" class="p-3 rounded border">
+          <option>Intensivo (4 semanas)</option>
+          <option>Online (autoestudo)</option>
+          <option>Masterclass (1 dia)</option>
+        </select>
+        <textarea name="mensagem" placeholder="Mensagem" class="p-3 rounded border md:col-span-2"></textarea>
+        <button type="submit" class="md:col-span-2 bg-purple-600 text-white p-3 rounded">Enviar inscrição</button>
+      </form>
+      <p id="formMsg" class="mt-3 text-sm"></p>
+    </section>
+
+    <footer class="mt-12 text-center text-sm text-gray-500">© <span id="year"></span> Beleza em Foco — Todos os direitos reservados</footer>
+  </main>
+
+  <script>
+    // menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', ()=> mobileMenu.classList.toggle('hidden'));
+
+    // form submit (simulação)
+    const form = document.getElementById('signupForm');
+    const formMsg = document.getElementById('formMsg');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const data = new FormData(form);
+      // Aqui você pode enviar para um servidor via fetch
+      formMsg.textContent = 'Recebemos sua inscrição — entraremos em contato por e-mail em até 48h.';
+      form.reset();
+    });
+
+    // ano no footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
